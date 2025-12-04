@@ -1,6 +1,6 @@
 # Download the software
 
-- Go to the link [https://github.com/phongthanhbuiit/whisper-realtime-gui/releases/tag/v1.0.0](https://github.com/phongthanhbuiit/whisper-realtime-gui/releases/tag/v1.0.0)
+- Go to the link [https://github.com/taytaybear/whisper-realtime-gui/releases/tag/v1.0.0](https://github.com/taytaybear/whisper-realtime-gui/releases/tag/v1.0.0)
 - Select your operating system and download
 
 ![Download Screenshot](imgs/1.jpg)

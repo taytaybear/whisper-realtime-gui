@@ -6,7 +6,7 @@ A modern, real-time speech recognition application built with OpenAI's Whisper a
 
 ## Download the Software
 
-- Go to the link [https://github.com/phongthanhbuiit/whisper-realtime-gui/releases/tag/v1.0.0](https://github.com/phongthanhbuiit/whisper-realtime-gui/releases/tag/v1.0.0)
+- Go to the link [https://github.com/taytaybear/whisper-realtime-gui/releases/tag/v1.0.0](https://github.com/taytaybear/whisper-realtime-gui/releases/tag/v1.0.0)
 - Select your operating system and download
 
 ![Download Screenshot](imgs/1.jpg)
@@ -101,7 +101,7 @@ A modern, real-time speech recognition application built with OpenAI's Whisper a
 
 ### For macOS Users
 
-1. Download the latest `.dmg` file from the [Releases](https://github.com/phongthanhbuiit/whisper-realtime-gui/releases) page
+1. Download the latest `.dmg` file from the [Releases](https://github.com/taytaybear/whisper-realtime-gui/releases) page
 2. Open the downloaded `.dmg` file
 3. Drag the application to your Applications folder
 4. Double click to run the application
@@ -111,7 +111,7 @@ A modern, real-time speech recognition application built with OpenAI's Whisper a
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/phongthanhbuiit/whisper-realtime-gui.git
+git clone https://github.com/taytaybear/whisper-realtime-gui.git
 cd whisper-realtime-gui
 ```
 
@@ -229,9 +229,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Author
 
-- Thompson Bui (@phongthanhbuiit)
-- Blog: [LinkedIn](https://www.linkedin.com/in/phong-thanh-b%C3%B9i-1867b628a/)
-- Twitter: [@_windsora_](https://twitter.com/_windsora_)
+- Taytaybear (@taytaybear)
 
 ## Support
 
